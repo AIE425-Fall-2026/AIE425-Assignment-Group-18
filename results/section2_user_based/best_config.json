@@ -1,0 +1,27 @@
+{
+  "overall": {
+    "method": "mcos",
+    "beta": 20,
+    "k": 40
+  },
+  "per_method": {
+    "raw": {
+      "beta": 5,
+      "k": 20,
+      "val_MAE": 0.7665502621911227,
+      "val_coverage": 99.7227855401961
+    },
+    "mcos": {
+      "beta": 20,
+      "k": 40,
+      "val_MAE": 0.6716234565487523,
+      "val_coverage": 98.10229027516792
+    },
+    "pearson": {
+      "beta": 40,
+      "k": 40,
+      "val_MAE": 0.6885699285574007,
+      "val_coverage": 95.7580606150812
+    }
+  }
+}

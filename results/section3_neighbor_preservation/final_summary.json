@@ -1,0 +1,36 @@
+{
+    "primary_K": 5,
+    "silhouette_best_K": 5,
+    "elbow_K": 10,
+    "global_configuration": {
+        "method": "mcos",
+        "beta": 20,
+        "k": 40
+    },
+    "neighbor_preservation": {
+        "average_NP10_pct": 30.333333333333332,
+        "pooled_NP10_pct": 30.333333333333332,
+        "undiscounted_NP10_pct": 22.0
+    },
+    "prediction_performance": {
+        "global_MAE": 0.6058057883414757,
+        "global_RMSE": 0.7850551916571284,
+        "global_coverage": 99.70972423802613,
+        "strict_MAE": 0.6673160713811298,
+        "strict_RMSE": 0.8646402946208294,
+        "strict_coverage": 91.00145137880988
+    },
+    "computational_efficiency": {
+        "global_similarity_time_s": 3.262381700100377,
+        "cluster_similarity_time_s": 0.6401347999926656,
+        "global_prediction_time_s": 0.10998639999888837,
+        "strict_prediction_time_s": 0.04975660005584359,
+        "pair_reduction_pct": 77.07835945315105,
+        "pair_reduction_factor": 4.36268947659364
+    },
+    "correlations": {
+        "pearson": -0.34809287236011355,
+        "spearman": -0.3548783649116631
+    },
+    "total_execution_time_s": 9.074449100065976
+}

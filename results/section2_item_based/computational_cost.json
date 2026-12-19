@@ -1,0 +1,11 @@
+{
+  "n_users": 3000,
+  "n_items": 9986,
+  "item_sim_nnz_train_sub": 2489208,
+  "item_sim_nnz_train_full": 3853432,
+  "item_sim_time_sub_s": 1.9338059425354004,
+  "item_sim_time_full_s": 2.770101308822632,
+  "item_pred_time_E_s": 0.17423129081726074,
+  "user_sim_time_full_s": 2.823174238204956,
+  "user_pred_time_E_s": 0.1885547637939453
+}

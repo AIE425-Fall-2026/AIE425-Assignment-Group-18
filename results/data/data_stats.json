@@ -1,0 +1,21 @@
+{
+  "raw_rows": 5976479,
+  "invalid_removed": 0,
+  "duplicates_removed": 0,
+  "clean_rows": 5976479,
+  "clean_users": 53424,
+  "clean_items": 10000,
+  "sample_users": 3000,
+  "sample_items": 9986,
+  "sample_ratings": 336227,
+  "sample_density_pct": 1.1223279257627345,
+  "train_full": 269016,
+  "train_sub": 215267,
+  "validation": 53749,
+  "test": 67211,
+  "eligible_target_users": 2952,
+  "activity_cutoffs": [
+    82.0,
+    98.0
+  ]
+}

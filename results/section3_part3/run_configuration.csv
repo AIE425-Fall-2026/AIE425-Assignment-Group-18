@@ -1,0 +1,2 @@
+users,books,train_ratings,target_users,eligible_test_pairs,BETA,K_NEIGHBORS,MAX_OUTSIDE,OUTSIDE_MIN_SIM,REPEATS,max_diff_vs_cf_utils
+3000,9986,269016,30,689,20,20,3,0.3,2,1.1102230246251565e-16

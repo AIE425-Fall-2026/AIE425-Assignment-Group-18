@@ -1,0 +1,61 @@
+{
+  "item_based": {
+    "similarity": "adjusted_cosine",
+    "beta": 40,
+    "beta_int": 40,
+    "k": 10,
+    "val_MAE": 0.6569753626996692,
+    "val_RMSE": 0.8787915480269297,
+    "val_coverage": 96.87063945375728
+  },
+  "user_based_track_c": {
+    "similarity": "mcos",
+    "beta": 20,
+    "k": 40,
+    "metrics_on_E": {
+      "MAE": 0.6058057883414757,
+      "RMSE": 0.7850551916571284,
+      "coverage": 99.70972423802613,
+      "N": 687,
+      "E": 689
+    }
+  },
+  "comparison_on_E": [
+    {
+      "method": "pred_item",
+      "MAE": 0.5878557707127847,
+      "RMSE": 0.7803516895692191,
+      "coverage": 99.27431059506532,
+      "N": 684,
+      "E": 689,
+      "subset": "all_E_689"
+    },
+    {
+      "method": "pred_user",
+      "MAE": 0.6058057883414757,
+      "RMSE": 0.7850551916571284,
+      "coverage": 99.70972423802613,
+      "N": 687,
+      "E": 689,
+      "subset": "all_E_689"
+    },
+    {
+      "method": "pred_item",
+      "MAE": 0.5878557707127847,
+      "RMSE": 0.7803516895692191,
+      "coverage": 100.0,
+      "N": 684,
+      "E": 684,
+      "subset": "common_predicted_684"
+    },
+    {
+      "method": "pred_user",
+      "MAE": 0.6065266814542434,
+      "RMSE": 0.786146591943918,
+      "coverage": 100.0,
+      "N": 684,
+      "E": 684,
+      "subset": "common_predicted_684"
+    }
+  ]
+}

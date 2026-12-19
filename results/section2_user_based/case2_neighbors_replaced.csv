@@ -1,0 +1,13 @@
+method,beta,replaced_%
+Raw cosine,5,96.33333333333333
+Raw cosine,10,100.0
+Raw cosine,20,100.0
+Raw cosine,40,100.0
+Mean-centered cosine,5,94.0
+Mean-centered cosine,10,99.33333333333333
+Mean-centered cosine,20,99.66666666666667
+Mean-centered cosine,40,99.66666666666667
+Pearson,5,96.0
+Pearson,10,99.66666666666667
+Pearson,20,100.0
+Pearson,40,100.0

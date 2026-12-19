@@ -1,0 +1,19 @@
+{
+  "seed": 425,
+  "n_train_rows": 269016,
+  "n_test_rows": 67211,
+  "n_target_users": 30,
+  "n_target_candidate_pairs_with_co_gt_0": 75644,
+  "low_overlap_max_co_used": 3,
+  "large_overlap_min_co_used": 10,
+  "corr_cosine_jaccard": 0.9727576912240603,
+  "n_cosine_ge_0.95": 0,
+  "n_jaccard_ge_0.5": 0,
+  "n_both_cosine_ge_0.95_and_jaccard_ge_0.5": 0,
+  "n_low_overlap_high_cosine_returned": 20,
+  "n_large_overlap_returned": 20,
+  "n_high_agreement_low_overlap_returned": 10,
+  "n_eligible_test_pairs_E": 689,
+  "n_E_items_present_in_train": 689,
+  "n_E_items_absent_from_train": 0
+}
